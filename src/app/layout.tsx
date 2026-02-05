@@ -4,8 +4,8 @@ import { Toaster } from '@/components/ui/toaster';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'VoiceNote',
-  description: 'Record your voice, get instant transcriptions, and generate AI-powered notes.',
+  title: 'AI Playground',
+  description: 'Generate notes from your voice, or descriptions from your images.',
 };
 
 export default function RootLayout({

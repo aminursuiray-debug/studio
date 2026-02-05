@@ -155,11 +155,12 @@ export default function VoiceNoteClient() {
     e.preventDefault();
     if (formRef.current) {
         setIsGenerating(true);
+        setGeneratedNotes(null);
         formRef.current.requestSubmit();
     }
   };
   
-  const canGenerate = !isRecording && (transcription.trim().length > 0 || audioDataUriRef.current);
+  const canGenerate = !isRecording && (transcription.trim().length > 0 || audioDataUriRef.current) && !isGenerating;
 
   return (
     <>
@@ -204,7 +205,7 @@ export default function VoiceNoteClient() {
               onClick={handleGenerateClick}
               size="lg"
               className={cn("w-full sm:w-auto bg-accent hover:bg-accent/90 text-accent-foreground")}
-              disabled={!canGenerate || isGenerating}
+              disabled={!canGenerate}
             >
               {isGenerating ? (
                 <>
