@@ -88,10 +88,21 @@ export default {
             height: '0',
           },
         },
+        'pulse-red': {
+          '0%, 100%': {
+            opacity: '1',
+            boxShadow: '0 0 0 0 hsl(var(--destructive) / 0.7)',
+          },
+          '70%': {
+            opacity: '0.7',
+            boxShadow: '0 0 0 10px hsl(var(--destructive) / 0)',
+          },
+        },
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
+        'pulse-red': 'pulse-red 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
       },
     },
   },
